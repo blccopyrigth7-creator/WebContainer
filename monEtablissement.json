@@ -1,0 +1,75 @@
+{
+  "establishment": {
+    "name": "BLCCOPYRIGTH",
+    "type": "Entreprise numérique",
+    "description": "BLCCOPYRIGTH est un écosystème technologique spécialisé dans les solutions cloud, le développement backend, la sécurité numérique et les outils open‑source.",
+    "slogan": "Digital. Secure. Open.",
+    "logo": "https://your-domain.com/assets/logo.png"
+  },
+
+  "contact": {
+    "email": "contact@blccopyrigth.com",
+    "phone": "+XXX XXX XXX",
+    "website": "https://blccopyrigth.com",
+    "address": {
+      "street": "123 Street of Enterprise",
+      "city": "Fiji Islands",
+      "country": "Fiji",
+      "postal_code": "00000"
+    }
+  },
+
+  "location": {
+    "latitude": -21.285,
+    "longitude": 55.411,
+    "google_place_id": "PLACE_ID_ICI",
+    "maps_url": "https://maps.google.com/?q=BLCCOPYRIGTH"
+  },
+
+  "business_profile": {
+    "categories": [
+      "Services informatiques",
+      "Développement logiciel",
+      "Cloud Computing",
+      "Sécurité numérique"
+    ],
+    "opening_hours": {
+      "monday": "08:00-18:00",
+      "tuesday": "08:00-18:00",
+      "wednesday": "08:00-18:00",
+      "thursday": "08:00-18:00",
+      "friday": "08:00-18:00",
+      "saturday": "Fermé",
+      "sunday": "Fermé"
+    }
+  },
+
+  "socials": {
+    "github": "https://github.com/blccopyrigth7-creator",
+    "linkedin": "https://linkedin.com/company/blccopyrigth",
+    "youtube": "https://youtube.com/@blccopyrigth"
+  },
+
+  "services": [
+    {
+      "name": "Développement Backend",
+      "description": "Conception d’API, microservices, infrastructures cloud."
+    },
+    {
+      "name": "Solutions Cloud",
+      "description": "Déploiement OpenShift, ROSA, Kubernetes, DevOps."
+    },
+    {
+      "name": "Sécurité Numérique",
+      "description": "mTLS, certificats, authentification, conformité."
+    },
+    {
+      "name": "Outils Open‑Source",
+      "description": "Écosystème BLCCOPYRIGTH sous licence CC0‑1.0."
+    }
+  ],
+
+  "status": "active",
+  "version": "1.0.0",
+  "last_update": "2026-05-29"
+}
